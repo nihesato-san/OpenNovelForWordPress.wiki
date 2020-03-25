@@ -1,1 +1,1 @@
-Welcome to the OpenNovelForWordPress wiki!
+Web小説のオープンソース運用を補助するためのWordPressのPlugin
